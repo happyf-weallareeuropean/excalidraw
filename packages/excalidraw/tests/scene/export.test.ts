@@ -51,7 +51,7 @@ describe("exportToSvg", () => {
 
   const DEFAULT_OPTIONS = {
     exportBackground: false,
-    viewBackgroundColor: "#ffffff",
+    viewBackgroundColor: "#000000",
     files: {},
   };
 

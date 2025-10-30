@@ -342,7 +342,7 @@ describe("AppStateDelta", () => {
       };
 
       const commonAppState = {
-        viewBackgroundColor: "#ffffff",
+        viewBackgroundColor: "#000000",
         selectedElementIds: {},
         selectedGroupIds: {},
         editingGroupId: null,
@@ -386,7 +386,7 @@ describe("AppStateDelta", () => {
     it("should maintain stable order for selectedElementIds", () => {
       const commonAppState = {
         name: "",
-        viewBackgroundColor: "#ffffff",
+        viewBackgroundColor: "#000000",
         selectedGroupIds: {},
         editingGroupId: null,
         croppingElementId: null,
@@ -432,7 +432,7 @@ describe("AppStateDelta", () => {
     it("should maintain stable order for selectedGroupIds", () => {
       const commonAppState = {
         name: "",
-        viewBackgroundColor: "#ffffff",
+        viewBackgroundColor: "#000000",
         selectedElementIds: {},
         editingGroupId: null,
         croppingElementId: null,
@@ -500,8 +500,8 @@ describe("AppStateDelta", () => {
         { name: "titled scene" },
       );
       const delta2 = Delta.create(
-        { viewBackgroundColor: "#ffffff" },
         { viewBackgroundColor: "#000000" },
+        { viewBackgroundColor: "#ffffff" },
       );
 
       const appStateDelta1 = AppStateDelta.create(delta1);
@@ -512,8 +512,8 @@ describe("AppStateDelta", () => {
       expect(appStateDelta).toBe(appStateDelta1);
       expect(appStateDelta.delta).toEqual(
         Delta.create(
-          { name: "untitled scene", viewBackgroundColor: "#ffffff" },
-          { name: "titled scene", viewBackgroundColor: "#000000" },
+          { name: "untitled scene", viewBackgroundColor: "#000000" },
+          { name: "titled scene", viewBackgroundColor: "#ffffff" },
         ),
       );
     });

@@ -21,7 +21,7 @@ describe("embedding scene data", () => {
       const svgNode = await utils.exportToSvg({
         elements: sourceElements,
         appState: {
-          viewBackgroundColor: "#ffffff",
+          viewBackgroundColor: "#000000",
           gridModeEnabled: false,
           exportEmbedScene: true,
         },
@@ -52,7 +52,7 @@ describe("embedding scene data", () => {
         mimeType: "image/png",
         elements: sourceElements,
         appState: {
-          viewBackgroundColor: "#ffffff",
+          viewBackgroundColor: "#000000",
           gridModeEnabled: false,
           exportEmbedScene: true,
         },

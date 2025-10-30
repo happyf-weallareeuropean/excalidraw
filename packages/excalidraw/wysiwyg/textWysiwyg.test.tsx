@@ -4,6 +4,7 @@ import { pointFrom } from "@excalidraw/math";
 import { getOriginalContainerHeightFromCache } from "@excalidraw/element";
 
 import {
+  COLOR_PALETTE,
   CODES,
   KEYS,
   FONT_FAMILY,
@@ -1503,7 +1504,7 @@ describe("textWysiwyg", () => {
           opacity: 100,
           roughness: 1,
           roundness: null,
-          strokeColor: "#1e1e1e",
+          strokeColor: COLOR_PALETTE.black,
           strokeStyle: "solid",
           strokeWidth: 2,
           type: "rectangle",

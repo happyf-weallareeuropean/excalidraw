@@ -12,7 +12,7 @@ export const diagramFixture = {
   source: "https://excalidraw.com",
   elements: [diamondFixture, ellipseFixture, rectangleFixture],
   appState: {
-    viewBackgroundColor: "#ffffff",
+    viewBackgroundColor: "#000000",
     gridModeEnabled: false,
   },
   files: {},
