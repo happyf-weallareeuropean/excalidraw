@@ -16,7 +16,7 @@ const exportLibraryItemToSvg = async (elements: LibraryItem["elements"]) => {
     elements,
     appState: {
       exportBackground: false,
-      viewBackgroundColor: COLOR_PALETTE.white,
+      viewBackgroundColor: COLOR_PALETTE.black,
     },
     files: null,
     renderEmbeddables: false,
